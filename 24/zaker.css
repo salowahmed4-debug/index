@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.contener {
+    width: 100%;
+    max-width: 430px;
+    min-height: auto;
+    margin: auto;
+    padding: 0;
+    background-color: transparent;
+    border: solid 1px green;
+}
+
+.header {
+    background-color: #0b3d2e;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.header button {
+    background-color: rgb(255, 214, 214);
+    width: 60px;
+    height: 23px;
+    position: absolute;
+    margin-left: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-style: none;
+    border-radius: 4px;
+}
+
+.header button a {
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+h2 {
+    padding-top: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.content {
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    width: 400px;
+    margin: auto;
+    margin-top: 70px;
+    padding: 20px;
+}
+
+.hade {
+    text-align: center;
+    background-color: #37836c;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.cou {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px auto;
+    border: 3px solid gold;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+
+.num {
+    font-size: 25px;
+}
+
+.btn {
+    font-size: 20px;
+    background-color: #168060;
+    width: 80%;
+    height: 40px;
+    border-style: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+.button {
+    margin: auto;
+    text-align: center;
+}
+
+.conte img {
+    margin-top: 20px;
+    width: 150px;
+    margin-right: 120px;
+}
+
+.conte {
+    margin-right: 30px;
+}
+
+.conte p {
+    font-weight: 900;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.btn a {
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 900;
+    color: white;
+    text-align: center;
+}
+
+.bt {
+    background-color: rgb(255, 214, 214);
+    width: 60px;
+    height: 23px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-style: none;
+    border-radius: 4px;
+    margin-right: 350px;
+}
